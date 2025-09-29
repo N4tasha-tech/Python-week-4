@@ -11,8 +11,9 @@ This project demonstrates how to handle Python files by:
 
 ## Project Structure
 
-newfile.py # Main python code with functions.
-README.md # Project documentation.
+1. Newfile.py # Main python code with functions
+
+2. README.md # Project documentation.
 
 ## How It Works
 
@@ -32,7 +33,7 @@ It then handles errors if the file does not exist or cannot be accessed.
 
 ## How to Run
 
-Save your code in your python file.
+Save your code in the python file.
 
 Open the terminal in the project folder.
 
